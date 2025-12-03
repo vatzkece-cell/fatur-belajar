@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periksa Kesehatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Periksa Kesehatan</h1>
+        <p class="subtitle">Layanan pengecekan kesehatan sederhana & edukatif</p>
+
+        <!-- Form BMI -->
+        <div class="card">
+            <h2>Cek BMI (Indeks Massa Tubuh)</h2>
+            <label>Berat Badan (kg)</label>
+            <input type="number" id="berat" placeholder="contoh: 60">
+
+            <label>Tinggi Badan (cm)</label>
+            <input type="number" id="tinggi" placeholder="contoh: 170">
+
+            <button onclick="hitungBMI()">Hitung BMI</button>
+            <p id="hasilBMI"></p>
+        </div>
+
+        <!-- Form gejala -->
+        <div class="card">
+            <h2>Cek Gejala Umum</h2>
+            <label>Pilih gejala yang dirasakan:</label>
+            <select id="gejala">
+                <option value="">-- Pilih Gejala --</option>
+                <option value="demam">Demam</option>
+                <option value="batuk">Batuk</option>
+                <option value="mual">Mual</option>
+                <option value="sakit_kepala">Sakit Kepala</option>
+                <option value="kelelahan">Kelelahan</option>
+            </select>
+
+            <button onclick="cekGejala()">Periksa</button>
+            <p id="hasilGejala"></p>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Periksa Kesehatan © 2025 — Bukan alat diagnosis medis</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
